@@ -1,0 +1,50 @@
+{
+    "version": 2,
+    "framework": null,
+    "functions": {
+        "api/index.php": { "runtime": "vercel-php@0.7.2" }
+    },
+    "routes": [
+        {
+            "src": "/build/(.*)",
+            "dest": "/public/build/$1"
+        },
+        {
+            "src": "/storage/(.*)",
+            "dest": "/public/storage/$1"
+        },
+        {
+            "src": "/logo.png", 
+            "dest": "/public/logo.png"
+        },
+        {
+            "src": "/(.*).(png|jpg|jpeg|gif|svg|ico)",
+            "dest": "/public/$1.$2"
+        },
+        {
+            "src": "/(.*)",
+            "dest": "/api/index.php"
+        }
+    ],
+    "env": {
+        "APP_ENV": "production",
+        "APP_DEBUG": "true",
+        "APP_URL": "",
+        "APP_KEY": "base64:/n2BUQzslx4+v/ITdyHJ/CgysAdD2ya/AFap/p0UDvA=",
+        "DB_CONNECTION": "mysql",
+        "DB_HOST": "nynrkl.h.filess.io",
+        "DB_PORT": "61030",
+        "DB_DATABASE": "sistem_penggajian_tomorrowme",
+        "DB_USERNAME": "sistem_penggajian_tomorrowme",
+        "DB_PASSWORD": "5e31230904fc9f1791288dab30695c00146142ae",
+        "APP_CONFIG_CACHE": "/tmp/config.php",
+        "APP_EVENTS_CACHE": "/tmp/events.php",
+        "APP_PACKAGES_CACHE": "/tmp/packages.php",
+        "APP_ROUTES_CACHE": "/tmp/routes.php",
+        "APP_SERVICES_CACHE": "/tmp/services.php",
+        "VIEW_COMPILED_PATH": "/tmp",
+        "CACHE_DRIVER": "array",
+        "LOG_CHANNEL": "stderr",
+        "SESSION_DRIVER": "cookie"
+    }
+}
